@@ -23,4 +23,20 @@ lst2 = [30, 40, 50, "Ram", 1, "Gopal", 80]
 for i in range(len(lst2)):
     if i == 2:
         print(lst2[i])  
+# Iterating / Traversing a List        
+names = ["John", "David", "James", "Jonathan"]
+
+# For-each style
+for name in names:
+    print(name)
+
+# Using index via range()
+for i in range(len(names)):
+    print(names[i])
+
+# While loop traversal
+i = 0
+while i < len(names):
+    print(names[i])
+    i += 1                
         

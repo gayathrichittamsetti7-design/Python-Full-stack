@@ -1,0 +1,5 @@
+#merging sets
+s1 = {10, 20, 30, 40}
+s2 = {50, "Rama"}
+s3 = {*s1, *s2}
+print(s3)
